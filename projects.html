@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Phil Escandon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-bg: #f4f1eb;
+            --color-text: #1a2e1a;
+            --color-text-muted: #4a5d4a;
+            --color-accent: #2d5a3d;
+            --color-card-bg: #faf8f4;
+            --color-card-border: #d4cfbf;
+            --color-hover: #e8e4d8;
+            --font-display: 'Cormorant Garamond', Georgia, serif;
+            --font-body: 'IBM Plex Sans', -apple-system, sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            font-size: 18px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--color-bg);
+            color: var(--color-text);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 4rem 2rem;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 640px;
+            animation: fadeUp 0.8s ease-out;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        header {
+            margin-bottom: 4rem;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.85rem;
+            font-weight: 400;
+            color: var(--color-text-muted);
+            text-decoration: none;
+            margin-bottom: 2rem;
+            transition: color 0.25s ease;
+        }
+
+        .back-link:hover {
+            color: var(--color-text);
+        }
+
+        h1 {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            color: var(--color-text);
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 4rem 2rem;
+            border: 1px dashed var(--color-card-border);
+            border-radius: 8px;
+            background: var(--color-card-bg);
+        }
+
+        .empty-state p {
+            font-size: 1rem;
+            color: var(--color-text-muted);
+            font-weight: 300;
+        }
+
+        .empty-state .icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            opacity: 0.5;
+        }
+
+        footer {
+            margin-top: auto;
+            padding-top: 4rem;
+            text-align: center;
+        }
+
+        footer p {
+            font-size: 0.75rem;
+            color: var(--color-text-muted);
+            font-weight: 300;
+        }
+
+        @media (max-width: 480px) {
+            html {
+                font-size: 16px;
+            }
+
+            body {
+                padding: 3rem 1.5rem;
+            }
+
+            h1 {
+                font-size: 2.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="index.html" class="back-link">← Back</a>
+            <h1>Projects</h1>
+        </header>
+
+        <main>
+            <div class="empty-state">
+                <div class="icon">🚧</div>
+                <p>Projects coming soon.</p>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>© 2024 Phil Escandon</p>
+    </footer>
+</body>
+</html>
